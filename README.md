@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+This is a test repo. 
+
+My name is Alix and I'm learning GitHub Foundations
 <!--
 **alixfernandez/alixfernandez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
